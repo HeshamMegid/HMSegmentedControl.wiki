@@ -4,3 +4,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [BR-290](https://itunes.apple.com/us/app/br-290/id603356987?mt=8&ign-mpt=uo%3D4)
 * [OSS Sampler](https://itunes.apple.com/us/app/oss-sampler/id602927970?mt=8&ign-mpt=uo%3D4)
 * [China Leisure Guide](https://itunes.apple.com/cn/app/cheng-shi-xiu-xian-zhi-nan/id545151046?mt=8)
+* [bip](https://itunes.apple.com/au/app/bip/id580008573?mt=8)
