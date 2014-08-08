@@ -6,3 +6,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [China Leisure Guide](https://itunes.apple.com/cn/app/cheng-shi-xiu-xian-zhi-nan/id545151046?mt=8)
 * [bip](https://itunes.apple.com/au/app/bip/id580008573?mt=8)
 * [NoNapkin](https://itunes.apple.com/us/app/nonapkin/id699489033?mt=8)
+* [LIVE3](https://itunes.apple.com/us/app/live3/id799195430?mt=8)
