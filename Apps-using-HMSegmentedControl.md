@@ -7,3 +7,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [bip](https://itunes.apple.com/au/app/bip/id580008573?mt=8)
 * [NoNapkin](https://itunes.apple.com/us/app/nonapkin/id699489033?mt=8)
 * [LIVE3](https://itunes.apple.com/us/app/live3/id799195430?mt=8)
+* [CycleMap](https://itunes.apple.com/app/id528869692)
