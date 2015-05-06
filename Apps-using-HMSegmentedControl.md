@@ -8,3 +8,6 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [NoNapkin](https://itunes.apple.com/us/app/nonapkin/id699489033?mt=8)
 * [LIVE3](https://itunes.apple.com/us/app/live3/id799195430?mt=8)
 * [CycleMap](https://itunes.apple.com/app/id528869692)
+* [Piccole Ricette](https://itunes.apple.com/app/id528983495)
+* [Italian Yummy](https://itunes.apple.com/app/id779430687)
+
