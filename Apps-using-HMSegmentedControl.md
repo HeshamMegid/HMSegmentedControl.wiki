@@ -10,4 +10,5 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [CycleMap](https://itunes.apple.com/app/id528869692)
 * [Piccole Ricette](https://itunes.apple.com/app/id528983495)
 * [Italian Yummy](https://itunes.apple.com/app/id779430687)
+* [Mico](https://itunes.apple.com/app/id908023218)
 
