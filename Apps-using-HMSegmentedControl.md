@@ -12,3 +12,5 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [Piccole Ricette](https://itunes.apple.com/app/id528983495)
 * [Italian Yummy](https://itunes.apple.com/app/id779430687)
 * [Mico](https://itunes.apple.com/app/id908023218)
+* [Bustle](https://itunes.apple.com/us/app/bustle/id791604919?mt=8)
+* [Zoboon](https://itunes.apple.com/app/id504979585)
