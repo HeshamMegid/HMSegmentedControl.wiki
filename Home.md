@@ -1,1 +1,1 @@
-* [App using HMSegmentedControl](https://github.com/HeshamMegid/HMSegmentedControl/wiki/Apps-using-HMSegmentedControl)
+* [Apps using HMSegmentedControl](https://github.com/HeshamMegid/HMSegmentedControl/wiki/Apps-using-HMSegmentedControl)
