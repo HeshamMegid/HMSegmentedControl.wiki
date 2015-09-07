@@ -17,3 +17,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [Zoboon](https://itunes.apple.com/app/id504979585)
 * [Time Tree](https://itunes.apple.com/cn/app/shi-guang-shu/id935546583?l=zh&ls=1&mt=8)
 * [Surge](http://surgeapp.org)
+* [OneTwoTrip!](https://itunes.apple.com/ru/app/id811057180)
