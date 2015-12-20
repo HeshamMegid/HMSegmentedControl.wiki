@@ -19,3 +19,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [Surge](http://surgeapp.org)
 * [OneTwoTrip!](https://itunes.apple.com/ru/app/id811057180)
 * [MixPix](https://itunes.apple.com/us/app/mixpix/id902494790?mt=8)
+* [LetsCargo](https://itunes.apple.com/us/app/letscargo-zhao-hao-yun-kuai/id979097592?mt=8)
