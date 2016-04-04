@@ -22,3 +22,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [MixPix](https://itunes.apple.com/us/app/mixpix/id902494790?mt=8)
 * [LetsCargo](https://itunes.apple.com/us/app/letscargo-zhao-hao-yun-kuai/id979097592?mt=8)
 * [iConsult](https://itunes.apple.com/us/app/iconsult/id582740414?mt=8)
+* [蘑菇街](https://itunes.apple.com/cn/app/mo-gu-jie-wo-mai-shou-jie/id452176796?mt=8)
