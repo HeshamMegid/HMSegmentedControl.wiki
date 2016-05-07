@@ -23,3 +23,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [LetsCargo](https://itunes.apple.com/us/app/letscargo-zhao-hao-yun-kuai/id979097592?mt=8)
 * [iConsult](https://itunes.apple.com/us/app/iconsult/id582740414?mt=8)
 * [蘑菇街](https://itunes.apple.com/cn/app/mo-gu-jie-wo-mai-shou-jie/id452176796?mt=8)
+* [Transform Workouts](https://itunes.apple.com/us/app/transform-workouts/id916645434?mt=8)
