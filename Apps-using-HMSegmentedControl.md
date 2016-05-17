@@ -24,3 +24,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [iConsult](https://itunes.apple.com/us/app/iconsult/id582740414?mt=8)
 * [蘑菇街](https://itunes.apple.com/cn/app/mo-gu-jie-wo-mai-shou-jie/id452176796?mt=8)
 * [Transform Workouts](https://itunes.apple.com/us/app/transform-workouts/id916645434?mt=8)
+* [摇钱术](https://itunes.apple.com/us/app/yao-qian-shu-ding-dian-cai-jing/id581816798?mt=8)
