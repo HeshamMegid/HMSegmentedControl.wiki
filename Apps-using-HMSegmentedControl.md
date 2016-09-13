@@ -27,3 +27,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [摇钱术](https://itunes.apple.com/us/app/yao-qian-shu-ding-dian-cai-jing/id581816798?mt=8)
 * [淘外淘](https://appsto.re/cn/WyjF-.i)
 * [Rio Medals](https://itunes.apple.com/app/id1143778124)
+* [Dibs](https://www.grabdibs.com)
