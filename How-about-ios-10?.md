@@ -1,1 +1,0 @@
-In the Xcode8  It is not appears normol
