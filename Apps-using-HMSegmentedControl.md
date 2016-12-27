@@ -29,3 +29,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [Rio Medals](https://itunes.apple.com/app/id1143778124)
 * [Dibs](https://www.grabdibs.com)
 * [Grenadine Event Guide](https://events.grenadine.co/event-and-conferences-mobile-app/)
+* [The Times of India](https://itunes.apple.com/in/app/the-times-of-india/id427589329?mt=8)
