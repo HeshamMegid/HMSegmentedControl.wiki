@@ -31,3 +31,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [Grenadine Event Guide](https://events.grenadine.co/event-and-conferences-mobile-app/)
 * [The Times of India](https://itunes.apple.com/in/app/the-times-of-india/id427589329?mt=8)
 * [时光网-让电影遇见生活](https://itunes.apple.com/us/app/shi-guang-wang-rang-dian-ying/id346703830?mt=8)
+* [Textbook Valet](https://itunes.apple.com/us/app/textbook-valet/id1002418698?mt=8)
