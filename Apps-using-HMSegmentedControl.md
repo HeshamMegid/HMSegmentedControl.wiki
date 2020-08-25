@@ -34,3 +34,4 @@ If you are using HMSegmentedControl in your app or know of an app that uses it, 
 * [Textbook Valet](https://itunes.apple.com/us/app/textbook-valet/id1002418698?mt=8)
 * [Imgur](https://itunes.apple.com/us/app/imgur-awesome-images-gifs/id639881495?mt=8)
 * [BleacherReport](https://apps.apple.com/us/app/bleacher-report-sports-news/id418075935)
+* [SwiftHub](https://itunes.apple.com/app/swifthub-git-client/id1448628710)
